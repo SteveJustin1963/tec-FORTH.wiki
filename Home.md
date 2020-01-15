@@ -1,9 +1,9 @@
 Welcome to the 16.4-tecFORTH wiki!
 
 
-## ## ## ## # Abstract
+# Abstract
 
-Introduction 
+## Introduction 
 
 Observe and Question 
 
