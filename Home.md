@@ -2,6 +2,7 @@ Welcome to the 16.4-tecFORTH wiki!
 
 
 # Abstract
+Forth, TEC-1, Z80, 
 
 # Introduction 
 Firth of Forth for the TEC-1 by John Hardy.
@@ -12,7 +13,11 @@ Proof test of functions.
 
 
 # Observe and Question 
+1. Port Firth into TEC-1
+2. 
 
+
+ 
 # Theory - testable
 
 # Prediction
@@ -32,6 +37,8 @@ Proof test of functions.
 # Acknowledgements
 
 # References
+https://code2flow.com/
+
 
 # Iterate, new hypotheses or predictions
 
