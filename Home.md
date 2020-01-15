@@ -3,29 +3,29 @@ Welcome to the 16.4-tecFORTH wiki!
 
 # Abstract
 
-## Introduction 
+# Introduction 
 
-Observe and Question 
+# Observe and Question 
 
-Theory - testable
+# Theory - testable
 
-Prediction
+# Prediction
 
-Method 
+# Method 
 
-Test
+# Test
 
-Report, figures, tables
+# Report, figures, tables
 
-Results
+# Results
 
-Discuss objectively, scientific significance 
+# Discuss objectively, scientific significance 
 
-Conclusion 
+# Conclusion 
 
-Acknowledgements
+# Acknowledgements
 
-References
+# References
 
-Iterate, new hypotheses or predictions
+# Iterate, new hypotheses or predictions
 
