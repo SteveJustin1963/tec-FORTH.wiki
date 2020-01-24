@@ -13,8 +13,12 @@ Proof test of functions.
 
 
 # Observe and Question 
-1. Port Firth into TEC-1
-2. 
+Port Firth into TEC-1
+Test with 
+* tec-BANG
+* tec-APUS
+* Forth Scientific Library
+
 
 
  
