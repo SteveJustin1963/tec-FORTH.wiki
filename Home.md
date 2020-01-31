@@ -13,10 +13,7 @@ Proof test of functions.
 
 
 # Observe and Question 
-
-* test againt circa 1980s forth of the time, eg figforth
-* test tec-APUS; APU 
-* test Forth Scientific Library
+Can Firth be a viable and robust Forth for the TEC-1? Can it pass rigorous test? 
 
 
 
@@ -28,7 +25,7 @@ Proof test of functions.
 # Method 
 Loading Firth into TEC-1 can be done several ways
 * hand loaded
-* rom emmulator
+* rom emulator
 * burn rom and boot
 * binary transfer with cct and host code
 * audio conversion app then load through DAT audio port 
@@ -36,6 +33,10 @@ Loading Firth into TEC-1 can be done several ways
 
 # Test
 Firth runs terminal session thru UART on tec-APUS (MC68B50P)
+
+* test against circa 1980s forth of the time, eg figforth
+* test tec-APUS; APU 
+* test Forth Scientific Library
 
 
 # Report, figures, tables
@@ -53,4 +54,5 @@ https://code2flow.com/
 
 
 # Iterate, new hypotheses or predictions
+
 
