@@ -14,8 +14,6 @@ Proof test of functions.
 
 # Observe and Question 
 
-
-Tests
 * test againt circa 1980s forth of the time, eg figforth
 * test tec-APUS; APU 
 * test Forth Scientific Library
