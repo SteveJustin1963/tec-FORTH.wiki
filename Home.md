@@ -10,7 +10,7 @@ John Hardy is developed a new Forth, “Firth of Forth” (2019- ) for the TEC-1
 
 # Observe and Question 
 Can Firth be a viable and robust Forth for the TEC-1? Can it pass rigorous tests?  
-
+Is Firth manual comprehensive and complete?
 
  
 # Theory - testable
@@ -55,6 +55,7 @@ https://code2flow.com/
 
 
 # Iterate, new hypotheses or predictions
+
 
 
 
