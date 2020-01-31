@@ -15,10 +15,13 @@ Can Firth be a viable and robust Forth for the TEC-1? Can it pass rigorous tests
  
 # Theory - testable
 Testing and reporting any bugs back through git. 
-* Forth libraries 
-* Scientific Forth 
-* drivers for addons.
-* Proof test of functions.
+* Standard Forth test from domain
+* Forth base functions
+* Forth higher functions
+* Test Forth libraries 
+* Test Forth Scientific libraries
+* Test drivers for addons eg tec-APUS, APU
+
 
 # Prediction
 
@@ -54,5 +57,7 @@ https://code2flow.com/
 
 
 # Iterate, new hypotheses or predictions
+
+
 
 
