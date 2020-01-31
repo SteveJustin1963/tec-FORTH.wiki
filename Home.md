@@ -13,11 +13,12 @@ Proof test of functions.
 
 
 # Observe and Question 
-Port Firth into TEC-1
-Test with 
-* tec-BANG
-* tec-APUS
-* Forth Scientific Library
+
+
+Tests
+* test againt circa 1980s forth of the time, eg figforth
+* test tec-APUS; APU 
+* test Forth Scientific Library
 
 
 
@@ -27,6 +28,10 @@ Test with
 # Prediction
 
 # Method 
+Port Firth into TEC-1 using 
+* transfer method, DAT, 
+* tec-BANG with 
+* terminal access thru tec-APUS
 
 # Test
 
