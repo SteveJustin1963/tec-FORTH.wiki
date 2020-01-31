@@ -5,27 +5,27 @@ Welcome to the 16.4-tecFORTH wiki!
 Forth, TEC-1, Z80, 
 
 # Introduction 
-Firth of Forth for the TEC-1 by John Hardy.
-Testing. Fault finding. Reporting. Suggestions and document manual updates.
-Develope Forth libraries taking in TEC-1 monitor routines and Scientific Forth and drivers for addons.
-Proof test of functions.
-
+John Hardy is developed a new Forth, “Firth of Forth” (2019- ) for the TEC-1 targeting the Z80 CPU. This project wants to test and confirm the viable and robust Forth.
 
 
 # Observe and Question 
-Can Firth be a viable and robust Forth for the TEC-1? Can it pass rigorous test? 
-
+Can Firth be a viable and robust Forth for the TEC-1? Can it pass rigorous tests?  
 
 
  
 # Theory - testable
+Testing and reporting any bugs back through git. 
+* Forth libraries 
+* Scientific Forth 
+* drivers for addons.
+* Proof test of functions.
 
 # Prediction
 
 # Method 
 Loading Firth into TEC-1 can be done several ways
 * hand loaded
-* rom emulator
+* ROM emulator
 * burn rom and boot
 * binary transfer with cct and host code
 * audio conversion app then load through DAT audio port 
