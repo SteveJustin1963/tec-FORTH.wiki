@@ -15,12 +15,7 @@ Can Firth be a viable and robust Forth for the TEC-1? Can it pass rigorous tests
  
 # Theory - testable
 Testing and reporting any bugs back through git. 
-* Standard Forth test from domain
-* Forth base functions
-* Forth higher functions
-* Test Forth libraries 
-* Test Forth Scientific libraries
-* Test drivers for addons eg tec-APUS, APU
+
 
 
 # Prediction
@@ -36,10 +31,13 @@ Loading Firth into TEC-1 can be done several ways
 
 # Test
 Firth runs terminal session thru UART on tec-APUS (MC68B50P)
-
 * test against circa 1980s forth of the time, eg figforth
-* test tec-APUS; APU 
+* Standard Forth test from domain
+* Forth base function test, including JH test
+* Forth higher functions
+* Test Forth libraries 
 * test Forth Scientific Library
+* Test drivers for addons eg tec-APUS, APU
 
 
 # Report, figures, tables
