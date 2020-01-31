@@ -28,12 +28,17 @@ Tests
 # Prediction
 
 # Method 
-Port Firth into TEC-1 using 
-* transfer method, DAT, 
-* tec-BANG with 
-* terminal access thru tec-APUS
+Loading Firth into TEC-1 can be done several ways
+* hand loaded
+* rom emmulator
+* burn rom and boot
+* binary transfer with cct and host code
+* audio conversion app then load through DAT audio port 
+* tec-BANG; bit bang serial with transfer app
 
 # Test
+Firth runs terminal session thru UART on tec-APUS (MC68B50P)
+
 
 # Report, figures, tables
 
