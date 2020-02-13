@@ -21,13 +21,12 @@ Testing and reporting any bugs back through git.
 # Prediction
 
 # Method 
-Loading Firth into TEC-1 can be done several ways
-* hand loaded
-* ROM emulator
-* burn rom and boot
-* binary transfer with cct and host code
-* audio conversion app then load through DAT audio port 
-* tec-BANG; bit bang serial with transfer app
+Install TEC-1 ROM Emulator by Ben Grimmett, https://github.com/SteveJustin1963/tec-ROM-EM-BG
+
+Load and boot Firth of Forth 
+"Firth is designed to run using a Motorola 6850 ACIA serial chip mapped to ports $80 and $81 (or 0x80 and 0x81) as per the hardware arrangement designed by Grant Searle." 
+https://github.com/jhlagado/firth
+
 
 # Test
 Firth runs terminal session thru UART on tec-APUS (MC68B50P)
