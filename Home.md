@@ -9,8 +9,11 @@ John Hardy is developed a new Forth, “Firth of Forth” (2019- ) for the TEC-1
 
 
 # Observe and Question 
-Can Firth be a viable and robust Forth for the TEC-1? Can it pass rigorous tests?  
-Is Firth manual comprehensive and complete?
+Test Firth 
+viable 
+robust 
+rigorous testing  
+manual comprehensive and complete
 
  
 # Theory - testable
@@ -19,7 +22,7 @@ Testing and reporting any bugs back through git.
 
 
 # Prediction
-
+Trust John! 
 # Method 
 Install TEC-1 ROM Emulator by Ben Grimmett, https://github.com/SteveJustin1963/tec-ROM-EM-BG
 
