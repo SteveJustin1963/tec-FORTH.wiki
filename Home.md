@@ -69,6 +69,8 @@ https://en.wikipedia.org/wiki/Forth_(programming_language)
 
 https://en.wikipedia.org/wiki/Firth
 
+http://pygmy.utoh.org/3ins4th.html
+
 ## Iterate, new hypotheses or predictions
 
 1. Update manual with all findings, make it comprehensive! 
