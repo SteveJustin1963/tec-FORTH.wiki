@@ -34,10 +34,10 @@ Our honorary genius, John Hardy has developed "Firth of Forth" (2019) for the TE
 4. https://github.com/SteveJustin1963/tec-BOOT n.a. (Justin 2020).
 5. https://github.com/SteveJustin1963/tec-ROM-EM-BG, ROM Emulator ready!
 6. Transfer https://github.com/jhlagado/firth to TEC-1. "Firth is designed to run using a Motorola 6850 ACIA serial chip mapped to ports $80 and $81 (or 0x80 and 0x81) as per the hardware arrangement designed by Grant Searle." (Hardy 2020). 
-8. https://github.com/SteveJustin1963/tec-APUS, AM9511 + 6850, ready!
+8. https://github.com/SteveJustin1963/tec-APUS, AM9511 + 6850, dev
 
-## Test
-see readme.md , Journal
+## Test Journal
+ 
 
 ## Report, figures, tables
 
