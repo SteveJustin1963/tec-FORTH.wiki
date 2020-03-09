@@ -26,18 +26,45 @@ Our honorary genius, John Hardy has developed "Firth of Forth" (2019) for the TE
 
 ## Method 
 
-## Load Forth into TEC-1
-1. BitBang and hex file transfer in Zip archive, n.a. (Robertson 2019).
-2. https://github.com/SteveJustin1963/tec-BANG, n.a. (Justin 2020).
-3. https://github.com/SteveJustin1963/tec-SERIAL-BG n.a. (Gremmett 2019).
-3. https://github.com/SteveJustin1963/tec-VIDEO-BG with serial n.a. (Gremmett 2019).
-4. https://github.com/SteveJustin1963/tec-BOOT n.a. (Justin 2020).
-5. https://github.com/SteveJustin1963/tec-ROM-EM-BG, ROM Emulator ready!
-6. Transfer https://github.com/jhlagado/firth to TEC-1. "Firth is designed to run using a Motorola 6850 ACIA serial chip mapped to ports $80 and $81 (or 0x80 and 0x81) as per the hardware arrangement designed by Grant Searle." (Hardy 2020). 
-8. https://github.com/SteveJustin1963/tec-APUS, AM9511 + 6850, dev
+1. Load Forth into TEC-1
+* enough ram/rom?
+* BitBang and hex file transfer in Zip archive, n.a. (Robertson 2019).
+* https://github.com/SteveJustin1963/tec-BANG, n.a. (Justin 2020).
+* https://github.com/SteveJustin1963/tec-SERIAL-BG, development rebooted March 2020, na for test (Gremmett 2019).
+* https://github.com/SteveJustin1963/tec-VIDEO-BG with serial n.a. (Gremmett 2019).
+* https://github.com/SteveJustin1963/tec-BOOT n.a. (Justin 2020).
+* https://github.com/SteveJustin1963/tec-ROM-EM-BG, ROM Emulator ready!
+* Transfer https://github.com/jhlagado/firth to TEC-1. "Firth is designed to run using a Motorola 6850 ACIA serial chip mapped to ports $80 and $81 (or 0x80 and 0x81) as per the hardware arrangement designed by Grant Searle." (Hardy 2020). 
+* https://github.com/SteveJustin1963/tec-APUS, AM9511 + 6850, dev
+
+2. Install serial port
+* https://github.com/SteveJustin1963/tec-SERIAL-BG na
+* https://github.com/SteveJustin1963/tec-BANG na
+* https://github.com/SteveJustin1963/tec-APUS, proto ready
+3. JH internal tests
+4. word testa listed in https://github.com/jhlagado/firth#Listing-words
+5. Word tests 
+* Standard benchmark tests  
+* Figforth tests
+* gforth tests
+* http://forth.org/OffeteStore/1010_SystemsGuideToFigForth.pdf
+* Peter Forth tests
+* ANS test
+* extended word tests
+* https://github.com/SteveJustin1963/tec-FORTH-SCIENTIFIC
+
+9. AM9511 test 
+* alpha code
 
 ## Test Journal
- 
+1. test code on asm80.com
+* simple maths, + - / * works
+* Q; when writing say ; test 4 4 + . ;
+
+run test get 8, all good, but
+
+ * how list new words?
+ * how to show the contents of test?
 
 ## Report, figures, tables
 
@@ -72,11 +99,10 @@ https://en.wikipedia.org/wiki/Firth
 http://pygmy.utoh.org/3ins4th.html
 
 ## Iterate, new hypotheses or predictions
-
-1. Update manual with all findings, make it comprehensive! 
-Use https://code2flow.com/ to also explain code in flow-chart.
-2. Squeeze Forth with mini Monitor into 4k ROM, active additional address line. (Hardy 2020)
-3. Redesign TEC-1D per Grant Searle, 8k ROM + 56K RAM. https://github.com/SteveJustin1963/TEC-1D
+1. Reflect findings into Firth docs
+2, Flow chart explanation; https://code2flow.com/ 
+2. New Forth-Monitor; Squeeze Forth + Monitor into 4k ROM, active additional address line. (Hardy 2020)
+3. Test with https://github.com/SteveJustin1963/TEC-1D-MJ 
 
 
 
