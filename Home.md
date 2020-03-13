@@ -5,8 +5,9 @@
 ## Abstract
 Forth, TEC-1, Z80, 
 
-## Lit Review
+## Literature Review
 https://dev.to/jhlagado/structured-programming-in-z80-assembly-554d
+https://github.com/jhlagado/struct-z80
 
 ## Introduction 
 
