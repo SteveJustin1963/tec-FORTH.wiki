@@ -76,24 +76,17 @@ https://www.facebook.com/otherunicorn
 https://en.wikipedia.org/wiki/Charles_H._Moore
 
 ## References
-
-Hardy, John 2020, https://docs.google.com/spreadsheets/d/196W4LSZB3WT3BBj0CI_23vvdlKwxeybq7q1GpcKLlhA/edit#gid=0&range=A21
-
-Robertson, Jim (2019) https://docs.google.com/spreadsheets/d/196W4LSZB3WT3BBj0CI_23vvdlKwxeybq7q1GpcKLlhA/edit#gid=756830046&range=A2 
-
- 
-
 https://en.wikipedia.org/wiki/Forth_(programming_language)
 
 https://en.wikipedia.org/wiki/Firth
 
 http://pygmy.utoh.org/3ins4th.html
 
+
 ## Iterate, new hypotheses or predictions
-1. Reflect findings into Firth docs
-2, Flow chart explanation; https://code2flow.com/ 
-2. New Forth-Monitor; Squeeze Forth + Monitor into 4k ROM, active additional address line. (Hardy 2020)
-3. Test with https://github.com/SteveJustin1963/TEC-1D-MJ 
+* Reflect findings into Firth docs
+* Flow chart explanation; https://code2flow.com/ 
+* New Forth-Monitor; Squeeze Forth + Monitor into 4k ROM, active additional address line. (Hardy 2020)
 
 
 
