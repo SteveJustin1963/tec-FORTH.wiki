@@ -61,6 +61,8 @@ Historically Forth has proven itself in machine control over 50 years. Firth of 
   * Science 
     * AM9511 
     * https://github.com/SteveJustin1963/tec-FORTH-SCIENTIFIC
+  * Test code from https://jupiter-ace.co.uk/index.html
+  * Test code form https://sites.google.com/site/libby8dev/fignition
 
 ## Test Journal
 
