@@ -93,5 +93,5 @@ http://pygmy.utoh.org/3ins4th.html
 ## Iterate, new hypotheses or predictions
 * Make a n00b flowchart
 * New Forth-Monitor; Squeeze Forth + Monitor into 4k ROM, active additional address line. (Hardy 2020)
-  * https://github.com/jhlagado/SerMon
+* https://github.com/jhlagado/SerMon
 
