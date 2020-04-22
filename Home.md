@@ -20,7 +20,7 @@ I am dreaming of hundreds of Forth projects such as;
 * integrate Stellarium, AM9511 and 6850, read rotary encoders, drive stepper motors to control a reflector telescope. 
 * make a silicon brain covered with piezo transducers linked to reservoir-computing circuits, add sensors and expressions coding Forth to use IO, sound, speech, math, vision and a electroencephalography. Expand this into a robot. 
 
-Historically Forth has proven itself in machine control over 50 years. Firth of Forth can also
+Historically Forth has proven itself in machine control over 50 years. Firth of Forth can also !
 * To prove its a viable and robust system
 * Review and expand it technically until comprehensively complete.
 
@@ -36,9 +36,9 @@ Historically Forth has proven itself in machine control over 50 years. Firth of 
 * "Firth is designed to run using a Motorola 6850 ACIA serial chip mapped to ports $80 and $81 (or 0x80 and 0x81) as per the hardware arrangement designed by Grant Searle." (Hardy 2020). 
 * Serial HW
   * Consider https://github.com/SteveJustin1963/tec-BANG ...NA
-  * Consider https://github.com/SteveJustin1963/tec-SERIAL-BG ...NA
+  * Consider https://github.com/SteveJustin1963/tec-SERIAL-BG ...Yes March 2020
   * Consider https://github.com/SteveJustin1963/tec-VIDEO-BG with serial ...NA
-  * Consider https://github.com/SteveJustin1963/tec-APUS ...try
+  * Consider https://github.com/SteveJustin1963/tec-APUS ...under construction
 
 1. Transfer Forth .bin to TEC-1 and run
 * Code setup
