@@ -26,6 +26,8 @@ Historically Forth has proven itself in machine control over 50 years. Firth of 
 
  
 ## Theory - testable
+"I think people need to write more assembly language to appreciate the power of Forth. It's actually the solution to many problems but it requires exposure to those problem to understand them. Forth is the highest level solution for 8 bit. C language requires 16 bit architectures at a minimum." (John Hardy 2020)  
+
 
 ## Prediction
 "This is where the project gets interesting but nothing is ever smooth sailing, it's always hard" (Hardy 2020)
