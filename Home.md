@@ -19,7 +19,7 @@ Lets try Forth to be that language, lets try John Hardy's “Firth of Forth” o
 
 Later many new Forth projects can be explored more easily such as;
 * controlling a telescope and connecting to star maps
-* play with AI and resonating circuits and expand into a robotics 
+* play with AI and resonating circuits and expand into robotics 
 
 Historically Forth has proven itself in machine control over 50 years. Firth of Forth can also !
 * To prove its a viable and robust system
