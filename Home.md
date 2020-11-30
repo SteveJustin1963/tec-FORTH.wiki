@@ -18,7 +18,7 @@ Forth will make the tec-1 easier to use, faster and more powerful.
 1. Install working serial port addon to TEC-1.
 * "Firth is designed to run using a Motorola 6850 ACIA serial chip mapped to ports $80 and $81 (or 0x80 and 0x81) as per the hardware arrangement designed by Grant Searle." (Hardy 2020). 
 * Serial HW
-  * https://github.com/SteveJustin1963/tec-BANG ...NA
+  * https://github.com/SteveJustin1963/tec-BANG
   * https://github.com/SteveJustin1963/tec-SERIAL-BG
   * https://github.com/SteveJustin1963/tec-VIDEO-BG
   * https://github.com/SteveJustin1963/tec-APUS
@@ -46,7 +46,7 @@ Forth will make the tec-1 easier to use, faster and more powerful.
  * https://sites.google.com/site/libby8dev/fignition
 
 ##  Journal
-see wiki
+ 
 
 
 
