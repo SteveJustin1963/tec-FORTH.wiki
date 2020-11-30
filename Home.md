@@ -1,4 +1,10 @@
- 
+ ## Abstract
+Forth, TEC-1, Z80, 
+
+## Literature Review
+https://dev.to/jhlagado/structured-programming-in-z80-assembly-554d
+
+https://github.com/jhlagado/struct-z80
 
 ## Theory - testable
 "Forth is a simple, yet extensible language; its modularity and extensibility permit writing significant programs. A Forth environment combines the compiler with an interactive shell, where the user defines and runs subroutines called words. Words can be tested, redefined, and debugged as the source is entered without recompiling or restarting the whole program. All syntactic elements, including variables and basic operators, are defined as words. Forth environments vary in how the resulting program is stored, but ideally running the program has the same effect as manually re-entering the source." (wiki)
