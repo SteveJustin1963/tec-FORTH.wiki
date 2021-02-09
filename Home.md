@@ -51,10 +51,6 @@ Forth will make the tec-1 easier to use, faster and more powerful.
  * https://jupiter-ace.co.uk/index.html
  * https://sites.google.com/site/libby8dev/fignition
 
-##  Journal
- 
-
-
 
 ## Report, figures, tables
 
@@ -90,5 +86,24 @@ https://github.com/rachel8973/RC2014-FORTH
 Many new Forth projects can be explored more easily such as;
 * controlling a telescope and connecting to star maps
 * play with AI and resonating circuits and expand into robotics 
+
+
+##  Journal
+7 feb 2021
+
+Hi i want to run your forth only in ram from 800-3000, 6 stacked 2k ram chips. what is the correct config for constants.z80 file ? so it all fits in there? thanks. i have tried but usucessful. 
+
+John; sent February 7 at 1:42 AM
+Hi Stephen I have a series of constants declared in a file. I guess it could be moved up into ram but there's still the serial communicated. Right now that's expecting a routine at 38h because of interrupt mode 1. Forth is written to start at 0 because that's where reset puts the PC but if you can jump to 800 then the code could be moved there. I can test all this but what about the interrupt vector problem? There are ways around then but interrupt mode 2 is fairly complicated
+
+You sent February 7 at 9:40 PM
+thanks John, Ill have to study on int modes. btw whats the way to find each code block for each forth word? was hoping to use them as subs in asm code am writing.
+
+John sent February 7 at 9:53 PM
+Each forth word has a label with its name on it. So the name usually follows the ascii chars in the word. Fur example add word is called PLUS the multiply is STAR etc 
+
+it's easier to call machine code from Forth than the other way round. I can explain the way the forth engine works but that would probably be easier over a Zoom chat sometime. Basically you have two pointers HL and DE which point at the current and next instruction. You need to set it up right before you call a Forth word and getting back again. 
+
+Also Forth has special uses for the BC and the IX registers. So my advice is for you to write your to level routines in Forth and only call into machine code routines when needed to speed them up.
 
 
