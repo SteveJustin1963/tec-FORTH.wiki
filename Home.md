@@ -106,4 +106,10 @@ it's easier to call machine code from Forth than the other way round. I can expl
 
 Also Forth has special uses for the BC and the IX registers. So my advice is for you to write your to level routines in Forth and only call into machine code routines when needed to speed them up.
 
+21 feb 2021
+mod ram stack and rom
+
+https://github.com/SteveJustin1963/tec-RAM-STACK-4k
+
+
 
