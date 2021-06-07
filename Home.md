@@ -111,17 +111,17 @@ mod ram stack and rom
 
 https://github.com/SteveJustin1963/tec-RAM-STACK-4k
 
-John; Let me know if you need more help on Forth. When I implemented Firth I was still pretty much a beginner in the language. 
+JOhn
+Let me know if you need more help on Forth. When I implemented Firth I was still pretty much a beginner in the language. 
 
 I'm currently working on an updated and I think better version of Forth to run on the Z80. The goal with a little help on the hardware side from Craig Jones is a practical Forth development system.
-Wed 8:12 AM
-You sent June 2 at 8:12 AM
+
+sj
 Mon 12:04 PM
 You sent Yesterday at 12:04 PM
 i looked at ur zeforth, compiles to 4.5k, wow almost fits.
-Mon 1:05 PM
 
-John sent Yesterday at 1:14 PM
+jh
 it's coming along. I'm not sure what the size is, I think a bit more than that. I'm aiming at 8K because even 4K is a little squeezy. this will be a more complete Forth than Firth although I may mix more of the code between the two projects to get the right mix.
 John sent Yesterday at 1:14 PM
 you should be able to read the zeforth more easily, this is an adaptation of a pattern developed by Hanson Ting (a Forth giant ) called eForth. you can read his book Zen and the Forth language where he lays out eForth for the 8086 processor
@@ -131,14 +131,15 @@ John sent Yesterday at 1:14 PM
 I do have a feeling that you can write a smaller Forth like language for the z80 but that's a future project. I have a few ideas, not as small as STABLE or SIMPL but more capable.
 John sent Yesterday at 1:14 PM
 my plan is for a series of posts on how zeforth works in the tec-1 group because there's not enough Forth talk in that group! 😁 but not until I've got it running on real hardware. Nothing abstract or simulated.
-You sent Yesterday at 1:23 PM
-u are such an awesome man!! yes forth chat is needed in out group. when combined with a little hardware were off.  if we had a four command forth. ie read write run asm that concats between : ; i can throw projects into the group.
-You sent Yesterday at 1:23 PM
-out our
 
-John sent Yesterday at 1:25 PM
+sj
+u are such an awesome man!! yes forth chat is needed in our group. when combined with a little hardware were off.  if we had a four command forth. ie read write run asm that concats between : ; i can throw projects into the group.
+You sent Yesterday at 1:23 PM
+ 
+jh
 yeah a Forth style assembler is really needed. they exist, normal assembler is so under powered when compared with Forth but forth is really just a fancy macro system really. I need to think about that a bit more.
-You sent Yesterday at 1:40 PM
+
+sj
 awsome. im all for this creative retro. analysis, splitting the z80 atom. all the best things were invented 50+ years ago, including us. ohhh macros. just got a shiver lol. but ur right. it amazing how fancy the assembler syntax gets and its parallel forth universe buddy.
 You sent Yesterday at 1:41 PM
 the 3 dimensional asm universe plus the firth macro dimention and worm hole concatenation.
@@ -146,9 +147,8 @@ You sent Yesterday at 1:43 PM
 the four command forth would be stripped firth and add asm inline? its like subtractive programmy?
 You sent Yesterday at 1:44 PM
 i found out the other day the out() can out put three bytes simultaneously on data and addresses lines
-Mon 2:57 PM
 
-John sent Yesterday at 2:57 PM
+jh 
 yes that's one of those z80 instructions. we tend to still only use the 8080 approach. we've had a few years to learn the z80 extensions (45 years! 😅). there are a lot of things like that. 
 
 One of the tedious things about assembly for the z80 is that it has over 700 instruction really do all that much. you could imagine a series of Forth compile time words that worked more like this
@@ -157,8 +157,4 @@ One of the tedious things about assembly for the z80 is that it has over 700 ins
 : + C! add ;
 
 or something. I need to think about this a bit more.
-Mon 3:31 PM
-You sent Yesterday at 3:31 PM
-
-
 
