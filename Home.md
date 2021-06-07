@@ -108,8 +108,7 @@ Also Forth has special uses for the BC and the IX registers. So my advice is for
 
 21 feb 2021
 mod ram stack and rom
-
-https://github.com/SteveJustin1963/tec-RAM-STACK-4k
+ https://github.com/SteveJustin1963/tec-RAM-STACK-4k
 
 JOhn
 Let me know if you need more help on Forth. When I implemented Firth I was still pretty much a beginner in the language. 
@@ -117,9 +116,12 @@ Let me know if you need more help on Forth. When I implemented Firth I was still
 I'm currently working on an updated and I think better version of Forth to run on the Z80. The goal with a little help on the hardware side from Craig Jones is a practical Forth development system.
 
 sj
-Mon 12:04 PM
-You sent Yesterday at 12:04 PM
+Mon 8-6-2011
+12:04 PM
 i looked at ur zeforth, compiles to 4.5k, wow almost fits.
+
+https://github.com/jhlagado/zeforth
+
 
 jh
 it's coming along. I'm not sure what the size is, I think a bit more than that. I'm aiming at 8K because even 4K is a little squeezy. this will be a more complete Forth than Firth although I may mix more of the code between the two projects to get the right mix.
