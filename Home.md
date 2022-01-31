@@ -89,6 +89,132 @@ Many new Forth projects can be explored more easily such as;
 
 
 ##  Journal
+
+
+000000000000000000000000000
+
+Help Desk (FORTH, Inc.) <support@forth.com>
+Sat, Jan 26, 2019, 2:47 AM
+to me
+
+Sorry, we do not support anything that old (other than the 8051, which seemingly will live forever).
+
+If you want to learn SwiftX on a modern processor (32-bit ARM Cortex-M4), check out the NXP FRDM-K64F eval board. It’s cheap and has lots of stuff to play with. It runs SwiftX off the shelf.
+
+https://www.nxp.com/support/developer-resources/evaluation-and-development-boards/freedom-development-boards/mcu-boards/freedom-development-platform-for-kinetis-k64-k63-and-k24-mcus:FRDM-K64F
+
+
+—Leon
+
+
+On Jan 24, 2019, at 20:39, Steve Justin <support@forth.com> wrote:
+
+Name
+Steve Justin
+Company (optional)
+hobby
+E-mail
+stevejustin1963@gmail.com
+Subject
+swiftx z80
+Check any that apply
+Embedded systems
+Message
+do you have an evail or cost for embedded swiftx-z80 ?
+i want to run it on Tec-1, a very small hobby z80 trainer
+http://www.talkingelectronics.com/TE-1-15_pdfs/TE-Issue10.pdf
+please advise
+
+00000000000000000000000000000000000000
+
+
+Charles Moore <charleshmoore@icloud.com>
+Thu, May 23, 2019, 8:02 AM
+to me
+
+Sorry. Been there done that. I’ve put Forth on many platforms, though not the Z80.
+
+I’m busy with a new version for the PC, based on colorForth. As usual, it’ll be very different from classic Forth.
+
+Thanks for your interest.
+
+
+
+Steve Justin <stevejustin1963@gmail.com>
+Tue, May 21, 2019, 11:16 AM
+to chuck
+
+
+
+HI Chuck,
+
+I am honored to be able to contact you. I am part of a group of old farts (I am 56) who love working with vintage computers and especially an Australian home grown Z80 computer called the TEC-1 designed in 1983.
+
+I am a big fan of your forth, having only discovering it in 2018. I love sticking it to the big guy and opposing the establishment with the small TEC-1.
+
+Perhaps you have had enough of coding, but could I commission you and pay you to write a forth for our beloved TEC-1 computer? It would be historic for us and a lasting legacy of your genius.
+
+ 
+
+Love from down under
+
+Yours,
+
+Stephen Justin
+
+ 
+
+
+
+00000000000000000000000000000000000000000000000
+Re: [CamelForth] port forth to TEC-1 Z80
+Personal
+
+Brad Rodriguez <bj@camelforth.com>
+Sun, Apr 7, 2019, 11:48 PM
+to me
+
+Hi Steve,
+
+I hadn't previously heard of the TEC-1, but a glance at its Wikipedia
+page reminds me of the 6502-based KIM-1.  You'll certainly need
+additional I/O for the Forth terminal, and a serial port is probably
+both the simplest and most versatile solution.
+
+One concern is that, according to Wikipedia, the TEC-1 has only 4K of
+ROM.  For CamelForth you will need 8K of ROM.  2K of RAM will be
+sufficient for the Forth kernel, but won't leave a lot of room for
+applications.
+
+For comparison, a lot of work has been done with CamelForth on the
+MSP430G2553, with 8K of kernel ROM, 8K of Flash ROM for applications,
+and 512 bytes of RAM.  On the TEC-1 you'll probably want to put
+applications in RAM.  (Perhaps battery-backed static RAM.)
+
+I think that, once you've got the serial port working, you'll find that
+Z80 CamelForth is easy to port.  You just need to write three serial I/O
+routines (KEY, KEY?, and EMIT), and to adjust the memory map.  Feel free
+to send questions from time to time.  But I'd prefer not to get into a
+paid-support arrangement right now.
+
+Regards,
+Brad
+
+On Fri, 5 Apr 2019 07:15:54 +0000
+Steve Justin <stevejustin1963@gmail.com> wrote:
+
+> hi. very interested to get forth running on an Australian z80 trainer
+> called Tec-1. circa 1983. The designers have revived it 2018 and has a
+> strong following supported by techs in fb australian vintage computer
+> group. i am a hobby tech with a huge love for forth. i am willing to
+> pay for help. as the tec1 lacks serial io. am currently building that
+> in the hope to get forth season running. regs steve
+
+
+
+
+oooooooooooooooooooooooooooooooooo
+
 7 feb 2021
 
 Hi i want to run your forth only in ram from 800-3000, 6 stacked 2k ram chips. what is the correct config for constants.z80 file ? so it all fits in there? thanks. i have tried but usucessful. 
