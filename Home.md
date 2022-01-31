@@ -212,6 +212,16 @@ Steve Justin <stevejustin1963@gmail.com> wrote:
 
 oooooooooooooooooooooooooooooooooo
 
+Stephen Pelc
+ 1 mutual friend
+Managing Director at Microprocessor Engineering Ltd
+University of Southampton
+Stephen Justin
+J6tun1fpe7 22o3g,cn t20iuie9g20  · 
+On behalf of our group members, I would like to extend a warm welcome to Stephen Pelc into our group. He is the founder of MPE Forth and is a leader in Forth code and embedded development work. He has legacy Forth code that supports Z80 systems that is free under non-commercial use. Of interest is his system that can operate in tethered mode and would allow development of very compact small Forth code that can run on our TEC-1. Thank you Stephen. https://www.mpeforth.com/
+
+
+
 Stephen Justin TEC-1 Z80
 Personal
 
